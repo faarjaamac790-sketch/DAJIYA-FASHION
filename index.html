@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Dajiya Fashion - Elegant fashion for everyone.">
+
+  <title>DAJIYA FASHION | Elegance for Everyone</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="announcement">WELCOME TO DAJIYA FASHION — STYLE THAT SPEAKS</div>
+
+  <header class="header">
+
+    <a class="logo" href="#home">DAJIYA<span> FASHION.</span></a>
+
+    <nav class="nav" id="nav">
+
+      <a href="#home">Home</a>
+
+      <a href="#collections">Collections</a>
+
+      <a href="#shop">Shop</a>
+
+      <a href="#about">About</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="header-actions">
+
+      <button class="icon-btn" id="cartOpen" aria-label="Open shopping cart">🛍️ <span id="cartCount">0</span></button>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">THE NEW SEASON COLLECTION</p>
+
+        <h1>Elegance is<br><em>an attitude.</em></h1>
+
+        <p class="hero-description">Discover timeless fashion, beautiful details and pieces made to express your unique style.</p>
+
+        <a href="#shop" class="gold-btn">EXPLORE COLLECTION <span>→</span></a>
+
+      </div>
+
+      <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85" alt="Elegant fashion collection">
+
+        <div class="hero-stamp">STYLE<br>YOUR<br>STORY</div>
+
+      </div>
+
+      <div class="hero-bottom">TIMELESS STYLE · EVERYDAY LUXURY · DAJIYA FASHION</div>
+
+    </section>
+
+    <section class="section categories-section" id="collections">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">FIND YOUR STYLE</p>
+
+        <h2>Shop by <em>Collection</em></h2>
+
+        <p>Carefully selected styles for every moment.</p>
+
+      </div>
+
+      <div class="category-grid">
+
+        <button class="category-card" data-category="Women">
+
+          <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=80" alt="Women's fashion">
+
+          <span>WOMEN</span><small>Discover more →</small>
+
+        </button>
+
+        <button class="category-card" data-category="Men">
+
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80" alt="Men's fashion">
+
+          <span>MEN</span><small>Discover more →</small>
+
+        </button>
+
+        <button class="category-card" data-category="Kids">
+
+          <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80" alt="Kids fashion">
+
+          <span>KIDS</span><small>Discover more →</small>
+
+        </button>
+
+        <button class="category-card" data-category="Shoes">
+
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80" alt="Shoes">
+
+          <span>SHOES</span><small>Discover more →</small>
+
+        </button>
+
+      </div>
+
+    </section>
+
+    <section class="section shop-section" id="shop">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">CURATED FOR YOU</p>
+
+        <h2>Our <em>Collections</em></h2>
+
+        <p>Find something special for your wardrobe.</p>
+
+      </div>
+
+      <div class="shop-tools">
+
+        <div class="search-box">
+
+          <span>⌕</span>
+
+          <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+
+        </div>
+
+        <select id="sortSelect" aria-label="Sort products">
+
+          <option value="featured">Featured</option>
+
+          <option value="low">Price: Low to High</option>
+
+          <option value="high">Price: High to Low</option>
+
+          <option value="az">Name: A to Z</option>
+
+        </select>
+
+      </div>
+
+      <div class="filter-list" id="filterList">
+
+        <button class="filter-btn active" data-category="All">All</button>
+
+        <button class="filter-btn" data-category="Women">Women</button>
+
+        <button class="filter-btn" data-category="Men">Men</button>
+
+        <button class="filter-btn" data-category="Kids">Kids</button>
+
+        <button class="filter-btn" data-category="Shoes">Shoes</button>
+
+        <button class="filter-btn" data-category="Bags">Bags</button>
+
+        <button class="filter-btn" data-category="Accessories">Accessories</button>
+
+      </div>
+
+      <p class="result-count" id="resultCount"></p>
+
+      <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+    <section class="promo">
+
+      <div>
+
+        <p class="eyebrow">THE DAJIYA EXPERIENCE</p>
+
+        <h2>Fashion that feels<br><em>like you.</em></h2>
+
+        <p>Beautiful pieces. Thoughtful choices. A style that is yours.</p>
+
+        <a href="#shop" class="gold-btn">SHOP THE COLLECTION →</a>
+
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Fashion shopping">
+
+    </section>
+
+    <section class="section about-section" id="about">
+
+      <div class="about-image">
+
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion wardrobe">
+
+      </div>
+
+      <div class="about-copy">
+
+        <p class="eyebrow">OUR STORY</p>
+
+        <h2>Style with <em>meaning.</em></h2>
+
+        <p>DAJIYA FASHION brings together style, confidence and elegance. Our collection is designed for women, men and children, with fashion choices for everyday life and special occasions.</p>
+
+        <p>Our goal is simple: make discovering your next favourite look easy and enjoyable.</p>
+
+        <a href="#contact" class="text-link">GET IN TOUCH →</a>
+
+      </div>
+
+    </section>
+
+    <section class="benefits">
+
+      <div><span>✦</span><h3>Curated Styles</h3><p>Thoughtful fashion selections</p></div>
+
+      <div><span>♡</span><h3>Made for You</h3><p>Choices for every wardrobe</p></div>
+
+      <div><span>➤</span><h3>Easy Ordering</h3><p>Order directly through WhatsApp</p></div>
+
+    </section>
+
+    <section class="contact-section" id="contact">
+
+      <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+      <h2>Let's talk <em>fashion.</em></h2>
+
+      <p>Questions about a product or your order? Contact us directly.</p>
+
+      <a class="gold-btn" href="https://wa.me/252905368510" target="_blank" rel="noopener">CHAT WITH US ON WHATSAPP →</a>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+    <a class="logo" href="#home">DAJIYA<span> FASHION.</span></a>
+
+    <p>Elegance for everyone.</p>
+
+    <div class="footer-links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+
+    <small>© 2026 DAJIYA FASHION. All rights reserved.</small>
+
+  </footer>
+
+  <!-- CART DRAWER -->
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+
+    <div class="drawer-heading">
+
+      <h2>Your Bag <span id="drawerCount">(0)</span></h2>
+
+      <button class="close-btn" id="cartClose" aria-label="Close cart">×</button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+
+      <div class="subtotal"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+
+      <p class="delivery-note">Delivery cost will be confirmed when you place your order.</p>
+
+      <button class="gold-btn full-btn" id="checkoutBtn">PROCEED TO ORDER →</button>
+
+      <button class="continue-btn" id="continueShopping">Continue shopping</button>
+
+    </div>
+
+  </aside>
+
+  <!-- ORDER FORM -->
+
+  <div class="modal-backdrop" id="orderModal">
+
+    <div class="order-modal">
+
+      <button class="close-btn modal-close" id="orderClose" aria-label="Close order form">×</button>
+
+      <p class="eyebrow">ALMOST THERE</p>
+
+      <h2>Complete your <em>order.</em></h2>
+
+      <p class="modal-intro">Enter your details. Your order will be sent to our WhatsApp.</p>
+
+      <form id="orderForm">
+
+        <label for="customerName">Full name *</label>
+
+        <input id="customerName" name="customerName" type="text" placeholder="Your full name" required>
+
+        <label for="customerPhone">Phone number *</label>
+
+        <input id="customerPhone" name="customerPhone" type="tel" placeholder="Your phone number" required>
+
+        <label for="customerAddress">Delivery address *</label>
+
+        <textarea id="customerAddress" name="customerAddress" rows="3" placeholder="City, area and delivery address" required></textarea>
+
+        <label for="paymentMethod">Payment method</label>
+
+        <select id="paymentMethod" name="paymentMethod">
+
+          <option value="Cash on delivery (confirm with seller)">Cash on delivery (confirm with seller)</option>
+
+          <option value="Mobile money (confirm with seller)">Mobile money (confirm with seller)</option>
+
+        </select>
+
+        <label for="orderNote">Extra note (optional)</label>
+
+        <textarea id="orderNote" name="orderNote" rows="2" placeholder="Any additional information..."></textarea>
+
+        <div class="order-total"><span>Order subtotal</span><strong id="orderTotal">$0.00</strong></div>
+
+        <button class="gold-btn full-btn" type="submit">SEND ORDER TO WHATSAPP ↗</button>
+
+        <p class="secure-note">Your WhatsApp app will open with your order details ready to send.</p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
